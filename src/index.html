@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Notes App - Maula Ibrahim</title>
+  </head>
+  <body>
+    <header>
+      <app-bar></app-bar>
+    </header>
+
+    <loading-indicator></loading-indicator>
+
+    <main>
+      <section class="input-container">
+        <note-input></note-input>
+      </section>
+
+      <section class="notes-container">
+        <h2>Catatan Aktif</h2>
+        <div id="notesList" class="notes-grid"></div>
+      </section>
+
+      <section class="notes-container" style="margin-top: 3rem">
+        <h2>Arsip Catatan</h2>
+        <div id="archivedList" class="notes-grid"></div>
+      </section>
+    </main>
+  </body>
+</html>

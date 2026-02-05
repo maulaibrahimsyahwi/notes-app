@@ -1,0 +1,53 @@
+:root {
+  --primary: #3d5a80;
+  --secondary: #98c1d9;
+  --accent: #ee6c4d;
+  --bg: #f8f9fa;
+  --dark: #293241;
+}
+
+body {
+  font-family:
+    "Inter",
+    system-ui,
+    -apple-system,
+    sans-serif;
+  background-color: var(--bg);
+  color: var(--dark);
+  margin: 0;
+  line-height: 1.6;
+}
+
+main {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+.input-container {
+  background: white;
+  padding: 2rem;
+  border-radius: 12px;
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+  margin-bottom: 40px;
+}
+
+.notes-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+  gap: 25px;
+  align-items: start;
+}
+
+h2 {
+  margin-bottom: 20px;
+  color: var(--primary);
+  border-left: 5px solid var(--accent);
+  padding-left: 15px;
+}
+
+@media screen and (max-width: 768px) {
+  .notes-grid {
+    grid-template-columns: 1fr;
+  }
+}

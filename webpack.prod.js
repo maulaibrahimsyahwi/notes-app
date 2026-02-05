@@ -20,7 +20,5 @@ module.exports = merge(common, {
       },
     ],
   },
-  plugins: [
-    new CleanWebpackPlugin(), // Opsional tapi bagus, jika error hapus baris ini
-  ],
+  plugins: [new CleanWebpackPlugin()],
 });
